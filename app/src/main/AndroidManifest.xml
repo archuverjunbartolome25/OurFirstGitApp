@@ -11,6 +11,11 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.OurFirstGitApp">
+        <activity android:name=".Student1Activity" />
+        <activity android:name=".Student2Activity" />
+        <activity android:name=".Student3Activity" />
+        <activity android:name=".Student4Activity" />
+        <activity android:name=".Student5Activity" />
         <activity
             android:name=".MainActivity"
             android:exported="true"
